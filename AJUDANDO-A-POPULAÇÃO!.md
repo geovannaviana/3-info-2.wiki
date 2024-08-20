@@ -1,7 +1,7 @@
 Welcome to the 3-info-2 wiki!
  Alunas: Geovanna e Rafaela.
 
-                                               CELECIONANDO OS PROBLEMAS DAS ZONA RURAL
+                                               CELECIONANDO OS PROBLEMAS DA ZONA RURAL
 
 As estradas de terra na zona rural, frequentemente mal cuidadas e desprovidas de sinalização adequada, apresentam desafios significativos para quem se aventura por elas. Estas vias, muitas vezes essenciais para o acesso a áreas remotas e comunidades rurais, são frequentemente vítimas de negligência e falta de manutenção. A ausência de placas e sinais torna a navegação particularmente difícil, especialmente para motoristas que não conhecem a região ou que enfrentam condições climáticas adversas. Os buracos profundos e as irregularidades na superfície aumentam o risco de danos aos veículos e podem levar a acidentes graves, exigindo uma atenção constante dos condutores para evitar problemas. Além disso, as estradas mal cuidadas não só comprometem a segurança e o conforto dos passageiros, mas também dificultam o transporte de bens essenciais e serviços para a comunidade rural, perpetuando um ciclo de isolamento e desvantagem. A melhoria e manutenção dessas estradas são cruciais para garantir a segurança e o desenvolvimento sustentável das zonas rurais.
 
