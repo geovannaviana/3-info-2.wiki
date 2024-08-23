@@ -15,7 +15,7 @@ As estradas de terra na zona rural, frequentemente mal cuidadas e desprovidas de
 
 * Desafios na Navegação: Sem sinalização adequada, é difícil para os motoristas encontrar o caminho correto, o que pode resultar em perda de tempo e confusão, especialmente em áreas remotas ou desconhecidas.
 
-                                                                 SOLUÇÃO:
+                                                              SOLUÇÃO:
 Vamos criar um Web Site para que a população possa fazer denuncia ou solicitações, para que os responsáveis possa resolver os problemas.
 Na pagina inicial você ira fazer o cadastro com seus dados, em seguida você vai solucionar os problemas da estrada, enviando para prefeitura.
 Na segunda página você ira poder fazer a sua denuncia tanto anônima ou não.
