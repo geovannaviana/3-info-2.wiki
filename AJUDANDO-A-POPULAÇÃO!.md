@@ -7,7 +7,11 @@ As estradas de terra na zona rural, frequentemente mal cuidadas e desprovidas de
 
 * Acidentes de Trânsito: A falta de sinalização pode levar a confusão e desorientação, aumentando o risco de acidentes, especialmente em curvas fechadas, cruzamentos inesperados e áreas de terreno irregular.
 
-* Danos aos Veículos: Buracos e irregularidades na estrada podem causar danos significativos aos veículos, incluindo desgastes prematuros dos pneus, suspensão e alinhamento.
+* Danos aos Veículos: Buracos e irregularidades na estrada podem causar danos significativos aos veículos, incluindo desgastes prematuros dos pneus, 
+suspensão e alinhamento.
+
+
+
 
 * Aumento do Tempo de Viagem: Estradas mal conservadas e sem sinalização podem causar atrasos, pois os motoristas precisam dirigir mais devagar para evitar danos aos veículos e acidentes.
 
@@ -19,3 +23,4 @@ As estradas de terra na zona rural, frequentemente mal cuidadas e desprovidas de
 Vamos criar um Web Site para que a população possa fazer denuncia ou solicitações, para que os responsáveis possa resolver os problemas.
 Na pagina inicial você ira fazer o cadastro com seus dados, em seguida você vai solucionar os problemas da estrada, enviando para prefeitura.
 Na segunda página você ira poder fazer a sua denuncia tanto anônima ou não.
+
