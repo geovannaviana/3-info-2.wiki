@@ -26,13 +26,13 @@ Na segunda página você ira poder fazer a sua denuncia tanto anônima ou não.
 
 REQUISITOS FUNCIONAIS DO SISTEMA:
 
-|  ID   |      DESCRIÇÃO             | ENTRADA            | SAIDA           |
-| ------| ---------------------------|  ------------------| ----------------|
-| FR-01 | CADASTRO DE USUARIO        | NOME DE USUARIO    | CONTA DE USUARIO|
-| FR-02 | ENTRAR COM O GOV.BR        | SENHA              | LOGIN ATUALIZADO|
-| FR-03 | FAÇA LOGIN COM A APPLE     | EMAIL              |ESQUECEU A SENHA |
-| FR-04 | FAÇA LOGIN COM O FACEBOOK  | CPF                | AJUDA           |
-| FR-05 | ENTRAR NA PAGINA PRINCIPAL | FAZER SUA DENUNCIA | AJUDA           |
+|  ID   |      DESCRIÇÃO             | ENTRADA                   | SAIDA           |
+| ------| ---------------------------|  -------------------------| ----------------|
+| FR-01 | CADASTRO DE USUARIO        | NOME DE USUARIO           | CONTA DE USUARIO|
+| FR-02 | ENTRAR COM O GOV.BR        | SENHA                     | LOGIN ATUALIZADO|
+| FR-03 | FAÇA LOGIN COM A APPLE     | EMAIL                     |ESQUECEU A SENHA |
+| FR-04 | FAÇA LOGIN COM O FACEBOOK  | CPF                       | AJUDA           |
+| FR-05 | FAZER SUA DENUNCIA         | CAMPO DE TEXTO DE DENUNCIA| AJUDA           |
 
 REQUISITOS NÃO FUNCIONAIS DO SISTEMA:
 
