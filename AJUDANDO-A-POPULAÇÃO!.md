@@ -24,6 +24,8 @@ Vamos criar um Web Site para que a população possa fazer denuncia ou solicita�
 Na pagina inicial você ira fazer o cadastro com seus dados, em seguida você vai solucionar os problemas da estrada, enviando para prefeitura.
 Na segunda página você ira poder fazer a sua denuncia tanto anônima ou não.
 
+REQUISITOS FUNCIONAIS DO SISTEMA:
+
 |  ID   |      DESCRIÇÃO             | ENTRADA            | SAIDA           |
 | ------| ---------------------------|  ------------------| ----------------|
 | FR-01 | CADASTRO DE USUARIO        | NOME DE USUARIO    | CONTA DE USUARIO|
